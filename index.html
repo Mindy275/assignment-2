@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+    
+    <head>
+        <style>
+            .row{
+                width:720px;
+                margin: 10px auto 10px auto ;
+            }
+            .image-container {
+                display: table-cell;
+                vertical-align: middle;
+                padding:20px;
+            }
+            body {
+                background-color: rgb(242, 204, 143);
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <div class="row">
+            <div class="image-container">
+                <img id="img1" src="img/oneone.svg" height="200" width="200"
+                    onmouseover= "this.src='img/twoone.svg';"
+                    onmouseout= "this.src='img/oneone.svg';"
+                />
+            </div>
+            
+            <div class="image-container">
+                <img id="img2" src="img/onetwo.svg" height="200" width="200"
+                    onmouseover= "this.src='img/twotwo.svg';"
+                    onmouseout= "this.src='img/onetwo.svg';"
+                />
+            </div>
+            
+            <div class="image-container">
+                <img id="img3" src="img/onethree.svg" height="200" width="200"
+                    onmouseover= "this.src='img/twothree.svg';"
+                    onmouseout= "this.src='img/onethree.svg';"
+                />
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="image-container">
+                <img id="img4" src="img/onefour.svg" height="200" width="200"
+                    onmouseover= "this.src='img/twofour.svg';"
+                    onmouseout= "this.src='img/onefour.svg';"
+                />
+            </div>
+            <div class="image-container">
+                <img id="img5" src="img/onefive.svg" height="200" width="200"
+                    onmouseover= "this.src='img/twofive.svg';"
+                    onmouseout= "this.src='img/onefive.svg';"
+                />
+            </div>
+            <div class="image-container">
+                <img id="img6" src="img/onesix.svg" height="200" width="200"
+                    onmouseover= "this.src='img/twosix.svg';"
+                    onmouseout= "this.src='img/onesix.svg';"
+                />
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="image-container">
+                <img id="img7" src="img/oneseven.svg" height="200" width="200"
+                    onmouseover= "this.src='img/twoseven.svg';"
+                    onmouseout= "this.src='img/oneseven.svg';"
+                />
+            </div>
+            <div class="image-container">
+                <img id="img8" src="img/oneeight.svg" height="200" width="200"
+                    onmouseover= "this.src='img/twoeight.svg';"
+                    onmouseout= "this.src='img/oneeight.svg';"
+                />
+            </div>
+            <div class="image-container">
+                <img id="img9" src="img/onenine.svg" height="200" width="200"
+                    onmouseover= "this.src='img/twonine.svg';"
+                    onmouseout= "this.src='img/onenine.svg';"
+                />
+            </div>
+        </div>
+
+        <script>
+            var sound1 = new Audio("sound/light.mp3");
+            var sound2 = new Audio("sound/sparkle.mp3");
+            var sound3 = new Audio("sound/heartbeat.mp3");
+            var sound4 = new Audio("sound/wind.mp3");
+            var sound5 = new Audio("sound/writing.mp3");
+            var sound6 = new Audio("sound/sword.mp3");
+
+            window.onload = function() {
+                document.getElementById('img1').addEventListener('click', function () {sound1.play(); });  
+                document.getElementById('img2').addEventListener('click', function () {sound2.play(); });
+                document.getElementById('img3').addEventListener('click', function () {sound1.play(); });
+                document.getElementById('img4').addEventListener('click', function () {sound3.play(); });
+                document.getElementById('img5').addEventListener('click', function () {sound4.play(); }); 
+                document.getElementById('img6').addEventListener('click', function () {sound5.play(); }); 
+                document.getElementById('img7').addEventListener('click', function () {sound1.play(); }); 
+                document.getElementById('img8').addEventListener('click', function () {sound6.play(); }); 
+                document.getElementById('img9').addEventListener('click', function () {sound1.play(); });
+            }  
+        </script>   
+        
+    </body>
+    
+</html>
